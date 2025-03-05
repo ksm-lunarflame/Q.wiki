@@ -14,5 +14,5 @@
 | 2048-bit  | i2048  | u2048    | fix(example, i2048: 0); | flex(example, i2048: 0); |
 | 4096-bit  | i4096  | u4096    | fix(example, i4096: 0); | flex(example, i4096: 0); |
 | 8192-bit  | i8192  | u8192    | fix(example, i8192: 0); | flex(example, i8192: 0); |
-| 16384-bit | i16384 | 16384    | fix(example, i16384: 0);| flex(example, i16384: 0);|
+| 16384-bit | i16384 | u16384    | fix(example, i16384: 0);| flex(example, i16384: 0);|
 | 32768-bit | i32768 | u32768   | fix(example, i32768: 0);| flex(example, i32768: 0);|
